@@ -1,9 +1,29 @@
 body {
-    background-color: rgb(242, 224, 224);
+    background-color: white
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     align-items: center;
     text-align: center;
     color: blue;
+    display: flex;
+    flex-direction: column;
+}
+#content {
+    display: flex;
+    gap: 150px;
+}
+#content-instrucciones{
+    border: solid rgb(177, 170, 170);
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgb(177, 170, 170);
+  
+}
+#content-principal{
+    border: 1px solid rgb(177, 170, 170);
+    border-radius: 15px;
+    padding: 15px;
+    background-color: rgb(177, 170, 170);
+    flex: 1;
 }
 #adivinar-btn{
     background-color: green;
@@ -14,6 +34,7 @@ body {
     border: none;
     font-size: large;
 }
+
 #number-input{
     padding: 15px;
     border-radius: 12px;
